@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruang 412 • Versi 2</title>
+<style>
+  body { margin:0; display:grid; place-items:center; min-height:100vh; min-height:100dvh; background:white }
+  button { background:none; border:0; padding:0; cursor:pointer; width:min(78vw, 64vh, 440px); border-radius:12px }
+  button:focus-visible { outline:2px solid #fa776a; outline-offset:6px }
+  svg { display:block; width:100%; overflow:visible }
+  body { overflow:hidden }
+  .bagian {
+    transform-box:fill-box;
+    transform-origin:center;
+    animation:rakit 1.18s cubic-bezier(.22,.78,.22,1) var(--jeda) both;
+  }
+  @keyframes rakit {
+    from {opacity:0;transform:translate(var(--x),var(--y)) scale(.75)}
+    35% {opacity:1}
+    80% {transform:translate(0,0) scale(1.012)}
+    to {transform:translate(0,0) scale(1);opacity:1}
+  }
+  #nama {animation:terbuka .88s cubic-bezier(.24,.78,.24,1) 1.28s both}
+  @keyframes terbuka {
+    from {clip-path:inset(0 50%);opacity:0}
+    to {clip-path:inset(0 0);opacity:1}
+  }
+  #sinar {opacity:0;animation:lintas 1.08s ease-in-out 1.94s both}
+  @keyframes lintas {
+    from {transform:translateX(-420px);opacity:0}
+    25%,75% {opacity:.7}
+    to {transform:translateX(460px);opacity:0}
+  }
+  @media (prefers-reduced-motion:reduce) {
+    button:not(.ulang) svg * {animation:none!important}
+  }
+</style>
+</head>
+<body>
+<button aria-label="Putar ulang animasi logo Ruang 412" title="Klik untuk memutar ulang">
+<svg viewBox="245 150 654 796" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="warna" gradientUnits="userSpaceOnUse" x1="430" y1="715" x2="710" y2="219">
+      <stop stop-color="#ef508d"/>
+      <stop offset=".52" stop-color="#f76578"/>
+      <stop offset="1" stop-color="#fc8269"/>
+    </linearGradient>
+    <linearGradient id="kilau">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".5" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Setiap bagian bergerak sejajar sumbu isometrik logo. -->
+  <g id="simbol" fill="none" stroke="url(#warna)" stroke-width="11.7" stroke-linecap="round" stroke-linejoin="round">
+    <g class="bagian" style="--x:0px;--y:175px;--jeda:0s">
+      <path d="M470 701L419.5 672V381L571 293L621.5 322V381L520.5 439V672Z M419.5 381L470 410L621.5 322M470 410V701"/>
+    </g>
+    <g class="bagian" style="--x:-215px;--y:-124px;--jeda:.16s">
+      <path d="M419.5 556L318 497V323L419.5 264L520.5 322M318 323L369 352L470 293M369 352V469L419.5 497M369 469L419.5 439"/>
+    </g>
+    <g class="bagian" style="--x:215px;--y:-124px;--jeda:.33s">
+      <path d="M470 352V234L571 176L824 322V381L773 410V468L824 439V497L672 585V351L723 322L571 234L520.5 263L470 234M520.5 263V322M571 234V293L722.5 381L824 322M722.5 381V556L672 527M773 410L824 439"/>
+    </g>
+    <g class="bagian" style="--x:180px;--y:104px;--jeda:.49s">
+      <path d="M621.5 381L672 410V643L824 555L773 526M824 555V614L571 760L520.5 731V672L571 643V468L520.5 439M571 468L672 410M520.5 497L571 526L621.5 497V672L571 643M621.5 672L571 701V760M571 701L520.5 672"/>
+    </g>
+    <g class="bagian" style="--x:-140px;--y:81px;--jeda:.71s">
+      <path d="M369 526L318 555V614L369 643L419.5 614V556L369 585L318 555M369 585V643"/>
+    </g>
+  </g>
+  <!-- Tulisan digambar sebagai kurva agar tidak perlu mengunduh font -->
+  <g id="nama" fill="#626264" fill-rule="evenodd">
+    <path d="M266 890V806H305C341 806 345 851 313 859L338 890H322L298 860H279V890ZM279 817V849H305C327 849 327 817 305 817Z"/>
+    <path d="M349 831H361V865C361 888 394 885 394 863V831H406V890H395L394 882C382 900 349 894 349 866Z"/>
+    <path d="M471 831H483V890H471V881C455 903 421 892 421 861C421 830 454 820 471 840ZM433 861C433 888 471 888 471 861C471 834 433 834 433 861Z"/>
+    <path d="M501 890V831H512L513 839C527 821 558 829 558 855V890H546V857C546 833 513 835 513 858V890Z"/>
+    <path d="M620 834L626 825L635 832L628 841C641 857 635 875 619 882C645 892 640 926 603 926C584 926 572 917 572 900H583C584 920 623 919 623 903C623 893 614 889 603 889C560 889 561 829 603 829Q613 829 620 834ZM583 859C583 885 623 885 623 859C623 833 583 833 583 859Z"/>
+    <path d="M723 890V874H675L674 862L720 806H735V862H746V874H735V890ZM689 862H723V821Z"/>
+    <path d="M758 813L785 806V880H801V890H757V880H773V821L758 825Z"/>
+    <path d="M811 830C812 797 879 796 879 830Q879 856 846 856Q823 856 823 870V879H879V890H811V870Q811 845 845 845C875 845 873 816 845 816Q825 816 823 830Z"/>
+  </g>
+  <g id="sinar">
+    <path fill="url(#kilau)" transform="skewX(-14)" d="M612 130H788V950H612Z"/>
+  </g>
+</svg>
+</button>
+<script>
+  // Klik logo atau tekan Enter saat logo dipilih untuk mengulang.
+  const logo = document.querySelector('button');
+  logo.addEventListener('click', () => {
+    logo.classList.add('ulang');
+    logo.getAnimations({subtree:true}).forEach(animasi => {
+      animasi.currentTime = 0;
+      animasi.play();
+    });
+  });
+</script>
+</body>
+</html>
