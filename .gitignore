@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+TEMP/
+*.webm
+*.wav
+.DS_Store

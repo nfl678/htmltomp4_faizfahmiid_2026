@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "files": {
+    "animasi v1.html": {
+      "html_filename": "animasi v1.html",
+      "sha256": "b158bdd62e6329c90f2a92647ae4eba68e9493efbcdadca415a66436918ec2f4",
+      "output_filename": "animasi v1.mp4",
+      "status": "success",
+      "started_at": "2026-11-01T04:06:03+00:00",
+      "finished_at": "2026-11-01T04:06:08+00:00",
+      "duration_seconds": 2.6,
+      "detected_duration_seconds": 1.2,
+      "duration_source": "browser animation/media detection",
+      "resolution": "1920x1080",
+      "orientation": "landscape",
+      "fps": 30,
+      "audio_included": true,
+      "title": "Bahaya AI Bagi Mahasiswa | Motion Graphic"
+    },
+    "contoh v2.html": {
+      "html_filename": "contoh v2.html",
+      "sha256": "43cc7e02434513356251e06f767f2653ee56aac818ed457279fe264f55835681",
+      "output_filename": "contoh v2.mp4",
+      "status": "success",
+      "started_at": "2026-11-01T05:37:53+00:00",
+      "finished_at": "2026-11-01T05:38:53+00:00",
+      "duration_seconds": 57.167,
+      "detected_duration_seconds": 50.0,
+      "duration_source": "HTML metadata + browser detection",
+      "resolution": "1080x1920",
+      "orientation": "portrait",
+      "fps": 30,
+      "audio_included": true,
+      "title": "AI — Ketika Pelajar Berhenti Berpikir"
+    }
+  }
+}

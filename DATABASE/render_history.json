@@ -1,0 +1,62 @@
+[
+  {
+    "html_filename": "animasi v1.html",
+    "sha256": "b158bdd62e6329c90f2a92647ae4eba68e9493efbcdadca415a66436918ec2f4",
+    "status": "success",
+    "started_at": "2026-11-01T04:06:03+00:00",
+    "finished_at": "2026-11-01T04:06:08+00:00",
+    "output_filename": "animasi v1.mp4",
+    "duration_seconds": 2.6,
+    "detected_duration_seconds": 1.2,
+    "duration_source": "browser animation/media detection",
+    "error": null
+  },
+  {
+    "html_filename": "contoh v2.html",
+    "sha256": "5c30169d14087121308c99d1c5e356e5873dbfc63236d7be5864a376eb14f34c",
+    "status": "success",
+    "started_at": "2026-11-01T04:10:36+00:00",
+    "finished_at": "2026-11-01T04:10:42+00:00",
+    "output_filename": "contoh v2.mp4",
+    "duration_seconds": 2.2,
+    "detected_duration_seconds": 1.0,
+    "duration_source": "browser animation/media detection",
+    "error": null
+  },
+  {
+    "html_filename": "contoh v2.html",
+    "sha256": "28f69da65745c3a4bb423dbdf1b1f56da2c39ead368f505119bf269f2e5a6bab",
+    "status": "success",
+    "started_at": "2026-11-01T04:14:06+00:00",
+    "finished_at": "2026-11-01T04:15:22+00:00",
+    "output_filename": "contoh v2.mp4",
+    "duration_seconds": 68.867,
+    "detected_duration_seconds": 60.0,
+    "duration_source": "HTML metadata + browser detection",
+    "error": null
+  },
+  {
+    "html_filename": "contoh v2.html",
+    "sha256": "58cd789a689fc042bd433a751e381f906470b86cf7c31d784fc455050d12c20f",
+    "status": "success",
+    "started_at": "2026-11-01T05:17:19+00:00",
+    "finished_at": "2026-11-01T05:18:33+00:00",
+    "output_filename": "contoh v2.mp4",
+    "duration_seconds": 67.333,
+    "detected_duration_seconds": 58.0,
+    "duration_source": "HTML metadata + browser detection",
+    "error": null
+  },
+  {
+    "html_filename": "contoh v2.html",
+    "sha256": "43cc7e02434513356251e06f767f2653ee56aac818ed457279fe264f55835681",
+    "status": "success",
+    "started_at": "2026-11-01T05:37:53+00:00",
+    "finished_at": "2026-11-01T05:38:53+00:00",
+    "output_filename": "contoh v2.mp4",
+    "duration_seconds": 57.167,
+    "detected_duration_seconds": 50.0,
+    "duration_source": "HTML metadata + browser detection",
+    "error": null
+  }
+]
